@@ -28,9 +28,7 @@ app/
     scope.list               作用域：com.adb.useroperation
   AndroidManifest.xml
   build.sh                   完全自包含构建（javac + kotlinc + D8）
-captures/                    上机抓包（系统侧证据）
-keystore/ama.keystore.enc    加密后的签名密钥（见 docs）
-release/                     已构建的 APK
+release/                     已构建的 APK（含历史版本）
 docs/                        文档
 ```
 
