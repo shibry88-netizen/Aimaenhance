@@ -1,0 +1,21 @@
+# 构建产物
+app/out/
+app/dexout/
+app/*.apk
+app/*.apk.idsig
+app/app-aligned.apk
+app/app-unsigned.apk
+app/*.class
+app/classes.jar
+app/sources.txt
+app/kt-sources.txt
+app/merged/
+
+# 签名密钥 —— 绝对不能提交
+*.keystore
+keystore/
+
+# 系统
+.DS_Store
+Thumbs.db
+*.log
